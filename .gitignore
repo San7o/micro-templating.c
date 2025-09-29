@@ -1,0 +1,4 @@
+example
+*.o
+micro-templating
+*_example.html.c

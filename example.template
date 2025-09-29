@@ -1,0 +1,6 @@
+<p>Here is a generated list!</p>
+<ul>
+  %{ for(int i = 0; i < 10; ++i) { }%
+    <li> Item number %{ INT(i); }% </li>
+  %{ } }%
+</ul>

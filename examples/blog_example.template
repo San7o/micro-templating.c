@@ -1,0 +1,27 @@
+%{
+  const char* title = "About micro-templating";
+  const char* subtitle = "A great templating library";
+}%
+
+<h1>Welcome to by blog page</h1>
+
+<h2> %{ STRING(title); }% </h2>
+<h3> %{ STRING(subtitle); }% </h3>
+
+<p>Hi, using micro-templating is actually very simple. You can put C
+code in any text file inside special blocks. The cool thing is that you
+can run any C statement, like calculating a fibonacci number! </p>
+
+%{
+  int a = 0, b = 1, tmp;
+  for (int i = 2; i < 10; ++i)
+  {
+    tmp = b;
+    b = a + b;
+    a = tmp;
+  }
+}%
+
+<p>You can print variables with special macros, like INT and
+STRING. For example, the generator calculated the 10th fibonacci
+number which is %{ INT(b); }% </p>
