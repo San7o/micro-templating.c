@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT
 //
 // micro-templating.c
-// ------------------
+// ==================
 //
 // A simple tool to generate a file from a template, in ~200 lines of
 // code.
