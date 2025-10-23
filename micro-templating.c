@@ -135,7 +135,7 @@ void write_literal_chunk(FILE* generator_file, const char* text, size_t len)
   fwrite(print_start, sizeof(char), strlen(print_start), generator_file);
 
   // Write and replace escape sequences
-  for (int i = 0; i < len; ++i)
+  for (unsigned int i = 0; i < len; ++i)
   {
     if (text[i] == '\n')
     {
